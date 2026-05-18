@@ -1,0 +1,7 @@
+node_modules/
+zarasevi.db
+zarasevi.db-shm
+zarasevi.db-wal
+uploads/gallery/
+.env
+.claude/
